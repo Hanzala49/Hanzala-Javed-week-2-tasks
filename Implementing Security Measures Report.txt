@@ -1,0 +1,17 @@
+Documentation Report:
+
+•	validator → Email validation
+•	bcrypt → Password hashing
+•	json web token → Token-based auth
+•	helmet → Security headers
+
+Summary:
+
+Week 2: Security Implementation Features Implemented:
+
+•	Input using validator library
+•	 Password hashing using bcrypt 
+•	 JWT token generation and verification
+•	 Protected routes with token authentication
+•	 Security headers using helmet
+•	Tech Stack: Node.js, Express, JWT, Bcrypt, Validator, Helmet
